@@ -24,12 +24,12 @@
     create a folder, name:- frontend
 
 # step 2:- install and setup React:-
-  npm init
-  npm create vite@latest
-  npm install lucide-react
-  npm install react-router-dom
-  npm install tailwindcss
-  npm install react-hook-form
+   npm init
+   npm create vite@latest
+   npm install lucide-react
+   npm install react-router-dom
+   npm install tailwindcss
+   npm install react-hook-form
 
 # step 3:- stepup folder structure:-
 Frontend
